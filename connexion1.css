@@ -1,0 +1,170 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+
+        body {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
+                        url(chefbackground.png);
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            background: rgba(139, 69, 19, 0.92); 
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            width: 100%;
+            max-width: 400px;
+            border: 3px solid #D4AF37; 
+            position: relative;
+        }
+
+        
+
+        .back-btn {
+            background: rgba(212, 175, 55, 0.1); 
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            cursor: pointer;
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #D4AF37;
+            color: #8B4513;
+            transform: translateX(-3px);
+        }
+
+        h1 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+
+        .admin-badge {
+            background: linear-gradient(135deg, #008C45, #CD212A);
+            color: #F4F5F0;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            display: inline-block;
+            margin: 0 auto 20px auto;
+            text-align: center;
+            border: 2px solid #D4AF37;
+            width: fit-content;
+        }
+
+        .subtitle {
+            color: #F4F5F0; 
+            margin-bottom: 30px;
+            text-align: center;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #D4AF37; 
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            background: #F4F5F0; 
+            border: 2px solid #008C45; 
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s;
+            color: #333;
+        }
+
+        input:focus {
+            border-color: #D4AF37; 
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.3);
+        }
+
+        input::placeholder {
+            color: #888;
+            font-style: italic;
+        }
+
+        .login-btn {
+            background: linear-gradient(135deg, #008C45, #CD212A);
+            color: #F4F5F0;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            transition: all 0.3s;
+            border: 2px solid #D4AF37;
+        }
+
+        .login-btn:hover {
+            background: linear-gradient(135deg, #CD212A, #008C45);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .login-btn:active {
+            transform: translateY(0);
+        }
+
+         .forgot-password {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .forgot-password a {
+            color: #D4AF37;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-style: italic;
+        }
+
+        .forgot-password a:hover {
+            color: #F4F5F0;
+            text-decoration: underline;
+        }
+
+        /* Ajout d'une décoration italienne subtile */
+        .container::after {
+            content: "🍝 🍕 🍷";
+            text-align: center;
+            display: block;
+            margin-top: 25px;
+            font-size: 1.2rem;
+            color: #D4AF37;
+            opacity: 0.8;
+        }
+        

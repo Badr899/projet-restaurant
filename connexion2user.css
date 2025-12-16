@@ -1,0 +1,176 @@
+ :root {
+            --vert-italien: #008C45;    /* Vert italien */
+            --blanc-italien: #F4F5F0;   /* Blanc cassé */
+            --rouge-italien: #CD212A;   /* Rouge italien */
+            --or-italien: #D4AF37;      /* Or pour accents */
+            --marron-bois: #8B4513;     /* Brun bois */
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+
+         body {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                        url(pizzphoto.jpeg);
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: var(--blanc-italien);
+        }
+
+     .back-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--rouge-italien);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .back-btn:hover {
+            background: var(--vert-italien);
+            transform: translateX(-5px);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .pasta-decoration {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            animation: rotate 3s infinite ease-in-out;
+        }
+
+         .restaurant-title {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 3.5rem;
+            color: var(--or-italien);
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+         .slogan {
+            font-style: italic;
+            color: var(--blanc-italien);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+         .italian-flag {
+            display: flex;
+            height: 8px;
+            width: 150px;
+            margin: 0 auto;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+        
+        .flag-green { background: var(--vert-italien); flex: 1; }
+        .flag-white { background: var(--blanc-italien); flex: 1; }
+        .flag-red { background: var(--rouge-italien); flex: 1; }
+
+         .container {
+            background: rgba(139, 69, 19, 0.95);
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            width: 100%;
+            max-width: 500px;
+            border: 3px solid var(--or-italien);
+        }
+
+        .welcome-title {
+            color: var(--or-italien);
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+         .welcome-subtitle {
+            text-align: center;
+            color: var(--blanc-italien);
+            margin-bottom: 30px;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+          .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--or-italien);
+            font-weight: bold;
+            font-size: 1rem;
+        }
+         .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid var(--vert-italien);
+            border-radius: 10px;
+            font-size: 16px;
+            background: var(--blanc-italien);
+            transition: all 0.3s;
+            color: #333;
+        }
+        
+        .form-group input:focus {
+            border-color: var(--or-italien);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.3);
+        }
+        
+        .form-group input::placeholder {
+            color: #888;
+            font-style: italic;
+        }
+        
+        .required::after {
+            content: " *";
+            color: var(--rouge-italien);
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--vert-italien), var(--rouge-italien));
+            color: white;
+            border: none;
+            padding: 18px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            background: linear-gradient(135deg, var(--rouge-italien), var(--vert-italien));
+        }
+        
+        .submit-btn:active {
+            transform: translateY(-1px);
+        }
+        

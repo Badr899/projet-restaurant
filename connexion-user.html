@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="connexion2user.css">
+</head>
+<body>
+     <!-- Bouton retour -->
+    <button class="back-btn" onclick="window.location.href='index.html'">← Retour</button>
+
+
+     <!-- En-tête du restaurant -->
+    <div class="header">
+        <div class="pasta-decoration">🍝 🍕 🍷</div>
+        <h1 class="restaurant-title">La Dolce Vita</h1>
+        <p class="slogan">L'authentique saveur italienne depuis 1985</p>
+        <div class="italian-flag">
+            <div class="flag-green"></div>
+            <div class="flag-white"></div>
+            <div class="flag-red"></div>
+        </div>
+    </div>
+
+    <!-- Conteneur principal -->
+    <div class="container">
+        <h2 class="welcome-title">RÉSERVEZ VOTRE TABLE</h2>
+        <p class="welcome-subtitle">
+            Bienvenue dans notre trattoria ! Réservez votre table pour une expérience 
+            culinaire italienne inoubliable.
+        </p>
+         <!-- Formulaire de réservation SIMPLIFIÉ -->
+        <form id="reservationForm" method="POST" action="/reservation">
+            <!-- Informations personnelles -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nom" class="required">Nom</label>
+                    <input type="text" id="nom" name="nom" required 
+                           placeholder="Entrez votre nom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="prenom" class="required">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" required 
+                           placeholder="Entrez votre prénom">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="email" class="required">Email</label>
+                <input type="email" id="email" name="email" required 
+                       placeholder="exemple@email.com">
+            </div>
+            
+            <div class="form-group">
+                <label for="telephone" class="required">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone" required 
+                       placeholder="06 12 34 56 78">
+            </div>
+            
+            <!-- Bouton de soumission -->
+            <button type="submit" class="submit-btn">
+                RÉSERVER MAINTENANT
+            </button>
+        </form>
+    </div>
+     
+</body>
+</html>

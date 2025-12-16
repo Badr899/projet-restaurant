@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Role</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  
+  <div class="container">
+    <div class="selection-box">
+        <h1>Select Your Role</h1>
+        <p class="subtitle">
+            Please choose whether you are an administrator or a regular user to continue to the appropriate interface.
+        </p>
+
+        <div class="option-container">
+
+            <!-- ADMIN -->
+            <label class="option" id="adminOption">
+                <input type="radio" name="role" value="admin" hidden>
+
+                <div class="option-icon admin-icon">A</div>
+                <div class="option-text">
+                    <div class="option-title">Administrator</div>
+                    <div class="option-desc">
+                        Access to system settings, user management, and all administrative functions.
+                    </div>
+                </div>
+            </label>
+
+            <!-- USER -->
+            <label class="option" id="userOption">
+                <input type="radio" name="role" value="user" hidden>
+
+                <div class="option-icon user-icon">U</div>
+                <div class="option-text">
+                    <div class="option-title">Utilisateur</div>
+                    <div class="option-desc">
+                        Standard user access with permissions for regular tasks and content.
+                    </div>
+                </div>
+            </label>
+
+        </div>
+
+        <button class="continue-btn" id="continueBtn" disabled>
+            Continue as
+        </button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="script1.js"></script>
+
+    
+</body>
+</html>
